@@ -1,0 +1,68 @@
+================================================================================
+                            DIRECTORI FONTS
+                    Codi Font del Projecte
+================================================================================
+
+CONTINGUT:
+----------
+
+pom.xml
+    Fitxer de configuracio Maven per a la compilacio del projecte.
+    Inclou dependencies (JUnit 4.13.2) i configuracio de plugins.
+
+compilar.sh
+    Script de compilacio per a sistemes Unix/Linux.
+    Executa la compilacio completa del projecte.
+
+main/
+    Directori principal amb el codi font organitzat per packages:
+
+    main/Domini/
+        Classes del domini de l'aplicacio (capa de negoci):
+        - CtrlDomini.java - Controlador principal del domini
+        - CtrlEnquesta.java - Gestio d'enquestes
+        - CtrlResposta.java - Gestio de respostes
+        - CtrlAnalisi.java - Analisi i clustering
+        - Enquesta.java - Entitat enquesta
+        - Pregunta.java, PreguntaNum.java, PreguntaText.java,
+          PreguntaSeleccioUnica.java, PreguntaSeleccioMultiple.java
+        - RespostaEnquesta.java, RespostaPregunta.java i subclasses
+        - Clustering.java, Centroide.java - Algorisme K-means
+        - Avaluacio.java - Metriques de qualitat (Silhouette, Davies-Bouldin)
+        - SeleccioK.java - Elbow method i Gap statistic
+
+    main/Persistencia/
+        Classes de la capa de persistencia:
+        - CtrlPersistencia.java - Controlador de persistencia
+        - CsvUtils.java - Utilitats per llegir/escriure CSV
+
+    main/Presentacio/
+        Classes de la capa de presentacio (GUI Swing):
+        - CtrlPresentacio.java - Controlador de presentacio
+        - MainFrame.java - Finestra principal
+        - Panels: PanelEnquesta, PanelRespostes, PanelAnalisi, etc.
+        - Dialogs: DialogEditarPregunta, DialogEditarResposta, etc.
+
+    main/Drivers/
+        Drivers de prova interactius:
+        - DriverAplicacio.java - Driver principal
+        - DriverCtrlEnquesta.java, DriverCtrlResposta.java, DriverCtrlAnalisi.java
+
+================================================================================
+INSTRUCCIONS DE COMPILACIO:
+---------------------------
+
+Opcio 1 - Maven (recomanat):
+    cd FONTS
+    mvn clean compile
+
+Opcio 2 - Script:
+    cd FONTS
+    chmod +x compilar.sh
+    ./compilar.sh
+
+Opcio 3 - Manual:
+    cd FONTS
+    javac -d target/classes main/Domini/*.java main/Persistencia/*.java main/Presentacio/*.java
+
+================================================================================

@@ -1,0 +1,85 @@
+Directori Domini/
+
+Fitxers:
+
+- Avaluacio.java
+  Calcul de metriques de qualitat del clustering: SSE, silhueta,
+  Calinski-Harabasz i Davies-Bouldin. Tambe gestiona la seleccio
+  automatica de k (elbow).
+
+- Centroide.java
+  Representacio d'un centroide. Conté els vectors numerics i categorics,
+  i calcula la distancia amb una resposta.
+
+- Clustering.java
+  Emmagatzema l'assignacio de respostes als clusters i la llista de
+  centroides resultants.
+
+- CsvUtils.java
+  Funcions utilitaries per llegir i escriure linies CSV, tractant
+  separadors, espais i valors en blanc.
+
+- CtrlAnalisi.java
+  Controlador de l'analisi de respostes. Executa k-means, calcula
+  metriques i exporta assignacions.
+
+- CtrlDomini.java
+  Controlador general del sistema. Centralitza l'accés a enquestes,
+  respostes i analisi.
+
+- CtrlEnquesta.java
+  Gestio d'enquestes: creacio, modificacio, importacio i exportacio
+  de fitxers.
+
+- CtrlResposta.java
+  Gestio de respostes: creacio, validacio i importacio/exportacio
+  de respostes d'enquesta.
+
+- Enquesta.java
+  Representa una enquesta amb les seves preguntes, titol, descripcio
+  i ordre intern.
+
+- Kmeans.java
+  Implementacio estandard de l'algoritme k-means.
+
+- KmeansPlusPlus.java
+  Implementacio de la inicialitzacio k-means++ per millorar la
+  seleccio inicial de centroides.
+
+- Pregunta.java
+  Classe base de totes les preguntes. Defineix l'ID, l'enunciat, el
+  pes i les regles de validacio generals.
+
+- PreguntaNum.java
+  Pregunta numerica amb rang minim i maxim.
+
+- PreguntaSeleccioMultiple.java
+  Pregunta amb opcions multiples i limits (min, max) de seleccions.
+
+- PreguntaSeleccioUnica.java
+  Pregunta amb una sola opcio possible.
+
+- PreguntaText.java
+  Pregunta de text lliure amb limit de caracters.
+
+- RespostaEnquesta.java
+  Conte totes les respostes d'un respondent per a una enquesta concreta.
+  Tambe valida la coherencia de la resposta completa.
+
+- RespostaNum.java
+  Representacio d'una resposta numerica.
+
+- RespostaPregunta.java
+  Classe base de totes les respostes de pregunta.
+
+- RespostaSeleccioMultiple.java
+  Resposta corresponent a preguntes de seleccio multiple.
+
+- RespostaSeleccioUnica.java
+  Resposta per preguntes de seleccio unica.
+
+- RespostaText.java
+  Resposta de text lliure.
+
+- index.txt
+  Aquest fitxer.

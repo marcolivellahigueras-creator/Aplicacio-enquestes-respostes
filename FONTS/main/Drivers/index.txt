@@ -1,0 +1,27 @@
+Directori Drivers/
+
+Fitxers:
+
+- DriverAplicacio.java
+  Driver principal del projecte. Integra la gestio d'enquestes,
+  respostes i analisi de clustering en un sol executable. Permet
+  accedir als altres submenus i reproduir el funcionament complet
+  del sistema.
+
+- DriverCtrlAnalisi.java
+  Driver dedicat a l'analisi de respostes. Permet executar k-means
+  i k-means++, calcular les metriques (SSE, silhueta, CH, DB) i
+  exportar les assignacions de clusters a CSV.
+
+- DriverCtrlEnquesta.java
+  Driver de gestio d'enquestes. Permet importar enquestes des de
+  CSV, llistar-les, editar-les i exportar-les de nou. Prova la
+  creacio i la coherencia de preguntes i metadades.
+
+- DriverCtrlResposta.java
+  Driver de gestio de respostes. Permet importar respostes de CSV,
+  validar-les segons l'enquesta carregada, llistar-les i exportar-les.
+  Prova el tractament de respostes normals, extremes i amb omissions.
+
+- index.txt
+  Aquest fitxer.

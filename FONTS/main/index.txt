@@ -1,0 +1,14 @@
+Directori main/
+
+Aquest directori conte el codi font principal de l'aplicacio Java.
+
+Directoris:
+
+- Domini/
+  Conte les classes del domini de l'aplicacio: models d'Enquesta, Pregunta,
+  Resposta, algoritmes de clustering (K-means, etc.), i els controladors
+  (CtrlDomini, CtrlEnquesta, CtrlAnalisi, CtrlResposta).
+
+- Drivers/
+  Conte les classes de drivers per provar i executar els controladors
+  de l'aplicacio de manera independent.
