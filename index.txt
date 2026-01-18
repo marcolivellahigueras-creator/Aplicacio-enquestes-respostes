@@ -1,0 +1,34 @@
+================================================================================
+                            DIRECTORI DOCS
+                    Documentacio del Projecte
+================================================================================
+
+CONTINGUT:
+----------
+
+manual_usuari.pdf
+    Manual d'usuari complet de l'aplicacio.
+    Inclou guia d'instalacio, tutorial d'us, i referencia de totes les
+    funcionalitats del sistema de gestio d'enquestes.
+    58 pagines.
+
+distribucio_classes.pdf
+    Relacio de les classes implementades per cada membre de l'equip.
+    Inclou descripcio de cada classe i la seva funcionalitat principal.
+    5 pagines.
+
+document_proves_backup.pdf
+    Document exhaustiu de les proves efectuades.
+    Per a cada prova inclou:
+    - Objecte de la prova (casos d'us provats)
+    - Fitxers de dades necessaris
+    - Valors estudiats (caixa blanca/negra, conjunts homogenis)
+    - Efectes estudiats (funcionalitats de la GUI)
+    62 pagines.
+
+javadoc/
+    Carpeta amb la documentacio generada per Javadoc.
+    Inclou documentacio de totes les classes publiques del projecte.
+    Punt d'entrada: javadoc/apidocs/index.html
+
+================================================================================
