@@ -1,0 +1,3 @@
+JP04-CLUSTER2;Enquesta Clustering 2 Grups;Dades dissenyades per formar 2 clusters clars;Q-EDAT;PreguntaNum;Edat;false;18.0;80.0;1.0;
+JP04-CLUSTER2;Enquesta Clustering 2 Grups;Dades dissenyades per formar 2 clusters clars;Q-INGRESSOS;PreguntaNum;Ingressos mensuals;false;0.0;10000.0;1.0;
+JP04-CLUSTER2;Enquesta Clustering 2 Grups;Dades dissenyades per formar 2 clusters clars;Q-ESTUDIS;PreguntaSeleccioUnica;Nivell estudis;false;Primària|Secundària|Universitari|Postgrau;false;1.0;

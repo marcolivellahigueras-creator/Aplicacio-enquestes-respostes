@@ -1,0 +1,3 @@
+JP02-FRONTERA;Enquesta Valors Frontera;Prova valors límit i extrems;Q-NUM-RANG;PreguntaNum;Puntuació 0-10;false;0.0;10.0;1.0;
+JP02-FRONTERA;Enquesta Valors Frontera;Prova valors límit i extrems;Q-NUM-GRAN;PreguntaNum;Valor Gran;false;0.0;999999999.0;1.0;
+JP02-FRONTERA;Enquesta Valors Frontera;Prova valors límit i extrems;Q-SEL-MOLTES;PreguntaSeleccioUnica;Moltes Opcions;false;Op1|Op2|Op3|Op4|Op5|Op6|Op7|Op8|Op9|Op10;false;1.0;

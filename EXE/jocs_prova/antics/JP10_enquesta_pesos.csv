@@ -1,0 +1,4 @@
+JP10-PESOS;Enquesta Amb Pesos;Prova pesos diferents per preguntes;Q-IMPORTANT;PreguntaNum;Pregunta Important;false;0.0;10.0;3.0;
+JP10-PESOS;Enquesta Amb Pesos;Prova pesos diferents per preguntes;Q-NORMAL;PreguntaNum;Pregunta Normal;false;0.0;10.0;1.0;
+JP10-PESOS;Enquesta Amb Pesos;Prova pesos diferents per preguntes;Q-BAIXA;PreguntaNum;Pregunta Baixa Importància;false;0.0;10.0;0.5;
+JP10-PESOS;Enquesta Amb Pesos;Prova pesos diferents per preguntes;Q-SEL;PreguntaSeleccioUnica;Categoria;false;A|B|C;false;2.0;

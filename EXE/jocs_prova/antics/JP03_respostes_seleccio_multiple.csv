@@ -1,0 +1,12 @@
+JP03-SELMULT;RESP-001;Q-MULT01;RespostaSeleccioMultiple;Esports|Música
+JP03-SELMULT;RESP-001;Q-MULT02;RespostaSeleccioMultiple;Català|Castellà|Anglès
+JP03-SELMULT;RESP-001;Q-NUM01;RespostaNum;5
+JP03-SELMULT;RESP-002;Q-MULT01;RespostaSeleccioMultiple;Cinema
+JP03-SELMULT;RESP-002;Q-MULT02;RespostaSeleccioMultiple;Català
+JP03-SELMULT;RESP-002;Q-NUM01;RespostaNum;10
+JP03-SELMULT;RESP-003;Q-MULT01;RespostaSeleccioMultiple;Lectura|Viatges|Gastronomia
+JP03-SELMULT;RESP-003;Q-MULT02;RespostaSeleccioMultiple;Català|Castellà|Anglès|Francès|Alemany|Italià
+JP03-SELMULT;RESP-003;Q-NUM01;RespostaNum;20
+JP03-SELMULT;RESP-004;Q-MULT01;RespostaSeleccioMultiple;Esports|Cinema
+JP03-SELMULT;RESP-004;Q-MULT02;RespostaSeleccioMultiple;Anglès|Alemany
+JP03-SELMULT;RESP-004;Q-NUM01;RespostaNum;3

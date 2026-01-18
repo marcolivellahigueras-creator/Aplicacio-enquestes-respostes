@@ -1,0 +1,6 @@
+ENQ-47B8BB4F21;cluster-test;cluster-test;Q-3B90FA831D;PreguntaSeleccioUnica;gender;false;Male|Female|Other;false;1.0;
+ENQ-47B8BB4F21;cluster-test;cluster-test;Q-MARRIEDYN;PreguntaSeleccioUnica;married;false;Yes|No;false;1.0;
+ENQ-47B8BB4F21;cluster-test;cluster-test;Q-36A0CEBDCC;PreguntaSeleccioUnica;dependents;false;0|1|2|3|4|5;false;1.0;
+ENQ-47B8BB4F21;cluster-test;cluster-test;Q-F0B6C87F41;PreguntaSeleccioUnica;education;false;Graduate|HighSchool|PostGraduate|Primary|PhD;false;1.0;
+ENQ-47B8BB4F21;cluster-test;cluster-test;Q-AD01A0D1F2;PreguntaSeleccioUnica;self employed;false;Yes|No;false;1.0;
+ENQ-47B8BB4F21;cluster-test;cluster-test;Q-76FD5321A0;PreguntaNum;applicantincome;false;0.0;20000.0;1.0;

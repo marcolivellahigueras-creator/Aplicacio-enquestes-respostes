@@ -1,0 +1,5 @@
+ENQ-MISSING001;missing-test;missing-test;Q-GENDER;PreguntaSeleccioUnica;gender;true;Male|Female|Other;false;1.0;
+ENQ-MISSING001;missing-test;missing-test;Q-AGE;PreguntaNum;age;true;18.0;80.0;1.0;
+ENQ-MISSING001;missing-test;missing-test;Q-CAR;PreguntaSeleccioUnica;owns car;false;Yes|No;false;1.0;
+ENQ-MISSING001;missing-test;missing-test;Q-REGION;PreguntaSeleccioUnica;region;false;Urban|Suburban|Rural;false;1.0;
+ENQ-MISSING001;missing-test;missing-test;Q-SATISF;PreguntaNum;satisfaction (1-10);false;1.0;10.0;1.0;

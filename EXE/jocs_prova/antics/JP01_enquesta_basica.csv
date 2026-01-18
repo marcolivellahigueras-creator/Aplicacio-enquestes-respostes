@@ -1,0 +1,3 @@
+JP01-BASICA;Enquesta Bàsica;Enquesta simple per provar funcionalitat bàsica;Q-NUM01;PreguntaNum;Edat;false;0.0;120.0;1.0;
+JP01-BASICA;Enquesta Bàsica;Enquesta simple per provar funcionalitat bàsica;Q-SEL01;PreguntaSeleccioUnica;Gènere;false;Home|Dona|Altre;false;1.0;
+JP01-BASICA;Enquesta Bàsica;Enquesta simple per provar funcionalitat bàsica;Q-TXT01;PreguntaText;Comentaris;false;500;1.0;

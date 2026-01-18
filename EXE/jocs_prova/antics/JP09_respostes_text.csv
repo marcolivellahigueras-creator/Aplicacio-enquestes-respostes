@@ -1,0 +1,12 @@
+JP09-TEXT;RESP-01;Q-NOM;RespostaText;Joan Garcia López
+JP09-TEXT;RESP-01;Q-DESC;RespostaText;Aquesta és una descripció molt llarga que serveix per provar el comportament del sistema amb textos extensos. Inclou múltiples frases i paràgrafs per verificar que el processament és correcte.
+JP09-TEXT;RESP-01;Q-NUM;RespostaNum;8
+JP09-TEXT;RESP-02;Q-NOM;RespostaText;Maria Martínez i Puig
+JP09-TEXT;RESP-02;Q-DESC;RespostaText;Text amb caràcters especials: àèìòù áéíóú ñ ç ü. També números: 12345 i símbols: @#€%&.
+JP09-TEXT;RESP-02;Q-NUM;RespostaNum;7
+JP09-TEXT;RESP-03;Q-NOM;RespostaText;Pere
+JP09-TEXT;RESP-03;Q-DESC;RespostaText;Curt.
+JP09-TEXT;RESP-03;Q-NUM;RespostaNum;5
+JP09-TEXT;RESP-04;Q-NOM;RespostaText;Anna-Maria O'Brien
+JP09-TEXT;RESP-04;Q-DESC;RespostaText;Nom amb guions i apòstrofs per provar escapament correcte de caràcters.
+JP09-TEXT;RESP-04;Q-NUM;RespostaNum;9

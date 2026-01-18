@@ -1,0 +1,75 @@
+================================================================================
+                            DIRECTORI EXE
+                    Executables i Jocs d'Assaig
+================================================================================
+
+EXECUTABLES:
+------------
+
+gui-aplicacio.jar
+    Aplicacio principal amb interficie grafica (GUI Swing).
+    EXECUTABLE PRINCIPAL DEL PROJECTE.
+    Execucio: java -jar gui-aplicacio.jar
+
+driver-aplicacio.jar
+    Driver interactiu per provar funcionalitats del domini.
+    Permet testejar totes les operacions via consola.
+    Execucio: java -jar driver-aplicacio.jar
+
+driver-ctrl-enquesta.jar
+    Driver especific per al controlador d'enquestes.
+    Execucio: java -jar driver-ctrl-enquesta.jar
+
+driver-ctrl-resposta.jar
+    Driver especific per al controlador de respostes.
+    Execucio: java -jar driver-ctrl-resposta.jar
+
+driver-ctrl-analisi.jar
+    Driver especific per al controlador d'analisi.
+    Execucio: java -jar driver-ctrl-analisi.jar
+
+================================================================================
+JOCS D'ASSAIG:
+--------------
+
+jocs_prova/
+    Directori amb tots els jocs de prova organitzats.
+    Veure jocs_prova/README.md per descripcio detallada.
+
+    Jocs principals (casos d'us documentats):
+    - JP-A07_enquesta_import_valida.csv    Import enquesta valida
+    - JP-A08_enquesta_malformada.csv       Import enquesta malformada
+    - JP-B08_enquesta_rang_valid.csv       Validacio rangs numerics
+    - JP-C02_enquesta_sense_preguntes.csv  Enquesta buida
+    - JP-C08_enquesta_base.csv             Enquesta base per respostes
+    - JP-C08_respostes_valides.csv         Respostes valides
+    - JP-C09_respostes_enquesta_inexistent.csv  Error enquesta no trobada
+    - JP-C10_respostes_columnes_incorrectes.csv Error format columnes
+
+    Dades reals:
+    - enquesta_raco.csv / respostes_raco.csv   Dades del Raco FIB
+
+    jocs_prova/antics/
+        Jocs de prova addicionals de versions anteriors.
+        Inclou proves de clustering, valors frontera, text extens, etc.
+
+================================================================================
+INSTRUCCIONS D'EXECUCIO:
+------------------------
+
+1. Executar l'aplicacio principal:
+   java -jar gui-aplicacio.jar
+
+2. Provar amb jocs d'assaig:
+   - Obrir l'aplicacio
+   - Menu Fitxer > Importar Enquesta > Seleccionar jocs_prova/enquesta_raco.csv
+   - Menu Fitxer > Importar Respostes > Seleccionar jocs_prova/respostes_raco.csv
+   - Anar a la pestanya Analisi per executar clustering
+
+3. Provar drivers interactius:
+   java -jar driver-aplicacio.jar
+   (Seguir les instruccions del menu interactiu)
+
+================================================================================
+NOTA: Requisit Java 21 o superior per a l'execucio dels JARs.
+================================================================================

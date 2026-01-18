@@ -1,0 +1,12 @@
+ENQ-47B8BB4F21;test;test;Q-3B90FA831D;PreguntaSeleccioUnica;gender;false;Male|Female;false;1.0;
+ENQ-47B8BB4F21;test;test;Q-MARRIEDYN;PreguntaSeleccioUnica;married;false;Yes|No;false;1.0;
+ENQ-47B8BB4F21;test;test;Q-36A0CEBDCC;PreguntaSeleccioUnica;dependents;false;0|1|2|3+;false;1.0;
+ENQ-47B8BB4F21;test;test;Q-F0B6C87F41;PreguntaSeleccioUnica;education;false;Graduate|Not Graduate;false;1.0;
+ENQ-47B8BB4F21;test;test;Q-AD01A0D1F2;PreguntaSeleccioUnica;self employed;false;Yes|No;false;1.0;
+ENQ-47B8BB4F21;test;test;Q-76FD5321A0;PreguntaNum;applicantincome;false;0.0;9.9999999999999E13;1.0;
+ENQ-47B8BB4F21;test;test;Q-1234567890;PreguntaNum;coapplicantincome;false;0.0;9.9999999999999E13;1.0;
+ENQ-47B8BB4F21;test;test;Q-0987654321;PreguntaNum;loanamount;false;0.0;9.9999999999999E13;1.0;
+ENQ-47B8BB4F21;test;test;Q-1122334455;PreguntaNum;loanamountterm;false;0.0;1000.0;1.0;
+ENQ-47B8BB4F21;test;test;Q-5566778899;PreguntaNum;credithistory;false;0.0;1.0;1.0;
+ENQ-47B8BB4F21;test;test;Q-AABBCCDDEE;PreguntaSeleccioUnica;propertyarea;false;Urban|Semiurban|Rural;false;1.0;
+ENQ-47B8BB4F21;test;test;Q-FFEEDDCCBB;PreguntaSeleccioUnica;loanstatus;false;Yes|No;false;1.0;

@@ -1,0 +1,48 @@
+JP13-MIXTA;RESP-01;Q-NUM1;RespostaNum;25
+JP13-MIXTA;RESP-01;Q-NUM2;RespostaNum;8
+JP13-MIXTA;RESP-01;Q-TXT1;RespostaText;Joan Garcia
+JP13-MIXTA;RESP-01;Q-TXT2;RespostaText;Molt bona experiència general
+JP13-MIXTA;RESP-01;Q-SEL1;RespostaSeleccioUnica;Home
+JP13-MIXTA;RESP-01;Q-SEL2;RespostaSeleccioUnica;Universitari
+JP13-MIXTA;RESP-01;Q-MULT1;RespostaSeleccioMultiple;Esports|Música
+JP13-MIXTA;RESP-01;Q-MULT2;RespostaSeleccioMultiple;Mòbil|Portàtil
+JP13-MIXTA;RESP-02;Q-NUM1;RespostaNum;32
+JP13-MIXTA;RESP-02;Q-NUM2;RespostaNum;7
+JP13-MIXTA;RESP-02;Q-TXT1;RespostaText;Maria López
+JP13-MIXTA;RESP-02;Q-TXT2;RespostaText;Podria millorar
+JP13-MIXTA;RESP-02;Q-SEL1;RespostaSeleccioUnica;Dona
+JP13-MIXTA;RESP-02;Q-SEL2;RespostaSeleccioUnica;Postgrau
+JP13-MIXTA;RESP-02;Q-MULT1;RespostaSeleccioMultiple;Lectura|Viatges|Cinema
+JP13-MIXTA;RESP-02;Q-MULT2;RespostaSeleccioMultiple;Mòbil|Tauleta|Smartwatch
+JP13-MIXTA;RESP-03;Q-NUM1;RespostaNum;45
+JP13-MIXTA;RESP-03;Q-NUM2;RespostaNum;9
+JP13-MIXTA;RESP-03;Q-TXT1;RespostaText;Pere Martí
+JP13-MIXTA;RESP-03;Q-TXT2;RespostaText;Excel·lent
+JP13-MIXTA;RESP-03;Q-SEL1;RespostaSeleccioUnica;Home
+JP13-MIXTA;RESP-03;Q-SEL2;RespostaSeleccioUnica;Secundària
+JP13-MIXTA;RESP-03;Q-MULT1;RespostaSeleccioMultiple;Esports
+JP13-MIXTA;RESP-03;Q-MULT2;RespostaSeleccioMultiple;Sobretaula
+JP13-MIXTA;RESP-04;Q-NUM1;RespostaNum;28
+JP13-MIXTA;RESP-04;Q-NUM2;RespostaNum;6
+JP13-MIXTA;RESP-04;Q-TXT1;RespostaText;Anna Puig
+JP13-MIXTA;RESP-04;Q-TXT2;RespostaText;Sense comentaris
+JP13-MIXTA;RESP-04;Q-SEL1;RespostaSeleccioUnica;Dona
+JP13-MIXTA;RESP-04;Q-SEL2;RespostaSeleccioUnica;Batxillerat
+JP13-MIXTA;RESP-04;Q-MULT1;RespostaSeleccioMultiple;Música|Cinema
+JP13-MIXTA;RESP-04;Q-MULT2;RespostaSeleccioMultiple;Mòbil|Portàtil|Tauleta
+JP13-MIXTA;RESP-05;Q-NUM1;RespostaNum;55
+JP13-MIXTA;RESP-05;Q-NUM2;RespostaNum;10
+JP13-MIXTA;RESP-05;Q-TXT1;RespostaText;Jordi Soler
+JP13-MIXTA;RESP-05;Q-TXT2;RespostaText;Perfecte, res a afegir
+JP13-MIXTA;RESP-05;Q-SEL1;RespostaSeleccioUnica;Home
+JP13-MIXTA;RESP-05;Q-SEL2;RespostaSeleccioUnica;Postgrau
+JP13-MIXTA;RESP-05;Q-MULT1;RespostaSeleccioMultiple;Viatges|Lectura
+JP13-MIXTA;RESP-05;Q-MULT2;RespostaSeleccioMultiple;Mòbil|Portàtil|Smartwatch|Tauleta|Sobretaula
+JP13-MIXTA;RESP-06;Q-NUM1;RespostaNum;19
+JP13-MIXTA;RESP-06;Q-NUM2;RespostaNum;5
+JP13-MIXTA;RESP-06;Q-TXT1;RespostaText;Laura Vidal
+JP13-MIXTA;RESP-06;Q-TXT2;RespostaText;Primera vegada que faig una enquesta així
+JP13-MIXTA;RESP-06;Q-SEL1;RespostaSeleccioUnica;Dona
+JP13-MIXTA;RESP-06;Q-SEL2;RespostaSeleccioUnica;Batxillerat
+JP13-MIXTA;RESP-06;Q-MULT1;RespostaSeleccioMultiple;Música
+JP13-MIXTA;RESP-06;Q-MULT2;RespostaSeleccioMultiple;Mòbil

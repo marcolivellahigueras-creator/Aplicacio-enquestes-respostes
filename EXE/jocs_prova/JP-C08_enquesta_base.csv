@@ -1,0 +1,6 @@
+JP-C08-VALIDA;Enquesta per Respostes;Enquesta base per importar respostes;Q-NUM1;PreguntaNum;Puntuació (1-10);true;1.0;10.0;;1.0;
+JP-C08-VALIDA;Enquesta per Respostes;Enquesta base per importar respostes;Q-NUM2;PreguntaNum;Percentatge (0-100);false;0.0;100.0;;0.8;
+JP-C08-VALIDA;Enquesta per Respostes;Enquesta base per importar respostes;Q-SEL1;PreguntaSeleccioUnica;Categoria;true;A|B|C|D;false;;1.0;
+JP-C08-VALIDA;Enquesta per Respostes;Enquesta base per importar respostes;Q-SEL2;PreguntaSeleccioUnica;Satisfacció;false;Molt baix|Baix|Mitjà|Alt|Molt alt;true;;1.0;
+JP-C08-VALIDA;Enquesta per Respostes;Enquesta base per importar respostes;Q-MULT1;PreguntaSeleccioMultiple;Canals;true;Web|App|Telèfon|Presencial|Xat;1;3;1.0;
+JP-C08-VALIDA;Enquesta per Respostes;Enquesta base per importar respostes;Q-TXT1;PreguntaText;Comentari;false;200;;;0.5;

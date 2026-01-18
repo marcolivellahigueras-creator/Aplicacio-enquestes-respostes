@@ -1,0 +1,83 @@
+JP-C08-VALIDA;RESP-001;Q-NUM1;RespostaNum;7
+JP-C08-VALIDA;RESP-001;Q-NUM2;RespostaNum;65
+JP-C08-VALIDA;RESP-001;Q-SEL1;RespostaSeleccioUnica;A
+JP-C08-VALIDA;RESP-001;Q-SEL2;RespostaSeleccioUnica;Alt
+JP-C08-VALIDA;RESP-001;Q-MULT1;RespostaSeleccioMultiple;Web|App
+JP-C08-VALIDA;RESP-001;Q-TXT1;RespostaText;Usuari satisfet, procés ràpid.
+
+JP-C08-VALIDA;RESP-002;Q-NUM1;RespostaNum;8
+JP-C08-VALIDA;RESP-002;Q-NUM2;RespostaNum;20
+JP-C08-VALIDA;RESP-002;Q-SEL1;RespostaSeleccioUnica;B
+JP-C08-VALIDA;RESP-002;Q-SEL2;RespostaSeleccioUnica;Mitjà
+JP-C08-VALIDA;RESP-002;Q-MULT1;RespostaSeleccioMultiple;Telèfon
+JP-C08-VALIDA;RESP-002;Q-TXT1;RespostaText;Tramitació correcta.
+
+JP-C08-VALIDA;RESP-003;Q-NUM1;RespostaNum;5
+JP-C08-VALIDA;RESP-003;Q-NUM2;RespostaNum;90
+JP-C08-VALIDA;RESP-003;Q-SEL1;RespostaSeleccioUnica;C
+JP-C08-VALIDA;RESP-003;Q-SEL2;RespostaSeleccioUnica;Baix
+JP-C08-VALIDA;RESP-003;Q-MULT1;RespostaSeleccioMultiple;Presencial|Xat
+JP-C08-VALIDA;RESP-003;Q-TXT1;RespostaText;Millorable, però resolt.
+
+JP-C08-VALIDA;RESP-004;Q-NUM1;RespostaNum;10
+JP-C08-VALIDA;RESP-004;Q-NUM2;RespostaNum;5
+JP-C08-VALIDA;RESP-004;Q-SEL1;RespostaSeleccioUnica;A
+JP-C08-VALIDA;RESP-004;Q-SEL2;RespostaSeleccioUnica;Molt alt
+JP-C08-VALIDA;RESP-004;Q-MULT1;RespostaSeleccioMultiple;Web|Xat|App
+JP-C08-VALIDA;RESP-004;Q-TXT1;RespostaText;Excel·lent experiència.
+
+JP-C08-VALIDA;RESP-005;Q-NUM1;RespostaNum;1
+JP-C08-VALIDA;RESP-005;Q-NUM2;RespostaNum;0
+JP-C08-VALIDA;RESP-005;Q-SEL1;RespostaSeleccioUnica;D
+JP-C08-VALIDA;RESP-005;Q-SEL2;RespostaSeleccioUnica;Molt baix
+JP-C08-VALIDA;RESP-005;Q-MULT1;RespostaSeleccioMultiple;Presencial
+JP-C08-VALIDA;RESP-005;Q-TXT1;RespostaText;Mala atenció.
+
+JP-C08-VALIDA;RESP-006;Q-NUM1;RespostaNum;6
+JP-C08-VALIDA;RESP-006;Q-NUM2;RespostaNum;35
+JP-C08-VALIDA;RESP-006;Q-SEL1;RespostaSeleccioUnica;B
+JP-C08-VALIDA;RESP-006;Q-SEL2;RespostaSeleccioUnica;Alt
+JP-C08-VALIDA;RESP-006;Q-MULT1;RespostaSeleccioMultiple;App
+JP-C08-VALIDA;RESP-006;Q-TXT1;RespostaText;Bé, però pot millorar.
+
+JP-C08-VALIDA;RESP-007;Q-NUM1;RespostaNum;9
+JP-C08-VALIDA;RESP-007;Q-NUM2;RespostaNum;70
+JP-C08-VALIDA;RESP-007;Q-SEL1;RespostaSeleccioUnica;A
+JP-C08-VALIDA;RESP-007;Q-SEL2;RespostaSeleccioUnica;Alt
+JP-C08-VALIDA;RESP-007;Q-MULT1;RespostaSeleccioMultiple;Web
+JP-C08-VALIDA;RESP-007;Q-TXT1;RespostaText;Tot correcte.
+
+JP-C08-VALIDA;RESP-008;Q-NUM1;RespostaNum;4
+JP-C08-VALIDA;RESP-008;Q-NUM2;RespostaNum;55
+JP-C08-VALIDA;RESP-008;Q-SEL1;RespostaSeleccioUnica;C
+JP-C08-VALIDA;RESP-008;Q-SEL2;RespostaSeleccioUnica;Mitjà
+JP-C08-VALIDA;RESP-008;Q-MULT1;RespostaSeleccioMultiple;Telèfon|Xat
+JP-C08-VALIDA;RESP-008;Q-TXT1;RespostaText;Resposta acceptable.
+
+JP-C08-VALIDA;RESP-009;Q-NUM1;RespostaNum;3
+JP-C08-VALIDA;RESP-009;Q-NUM2;RespostaNum;15
+JP-C08-VALIDA;RESP-009;Q-SEL1;RespostaSeleccioUnica;D
+JP-C08-VALIDA;RESP-009;Q-SEL2;RespostaSeleccioUnica;Baix
+JP-C08-VALIDA;RESP-009;Q-MULT1;RespostaSeleccioMultiple;Presencial|Telèfon
+JP-C08-VALIDA;RESP-009;Q-TXT1;RespostaText;Esperava més.
+
+JP-C08-VALIDA;RESP-010;Q-NUM1;RespostaNum;2
+JP-C08-VALIDA;RESP-010;Q-NUM2;RespostaNum;85
+JP-C08-VALIDA;RESP-010;Q-SEL1;RespostaSeleccioUnica;C
+JP-C08-VALIDA;RESP-010;Q-SEL2;RespostaSeleccioUnica;Molt baix
+JP-C08-VALIDA;RESP-010;Q-MULT1;RespostaSeleccioMultiple;App|Xat
+JP-C08-VALIDA;RESP-010;Q-TXT1;RespostaText;Problemes amb la gestió.
+
+JP-C08-VALIDA;RESP-011;Q-NUM1;RespostaNum;9
+JP-C08-VALIDA;RESP-011;Q-NUM2;RespostaNum;40
+JP-C08-VALIDA;RESP-011;Q-SEL1;RespostaSeleccioUnica;B
+JP-C08-VALIDA;RESP-011;Q-SEL2;RespostaSeleccioUnica;Alt
+JP-C08-VALIDA;RESP-011;Q-MULT1;RespostaSeleccioMultiple;Web|Presencial
+JP-C08-VALIDA;RESP-011;Q-TXT1;RespostaText;Bon servei en general.
+
+JP-C08-VALIDA;RESP-012;Q-NUM1;RespostaNum;7
+JP-C08-VALIDA;RESP-012;Q-NUM2;RespostaNum;10
+JP-C08-VALIDA;RESP-012;Q-SEL1;RespostaSeleccioUnica;A
+JP-C08-VALIDA;RESP-012;Q-SEL2;RespostaSeleccioUnica;Molt alt
+JP-C08-VALIDA;RESP-012;Q-MULT1;RespostaSeleccioMultiple;Web|App|Telèfon
+JP-C08-VALIDA;RESP-012;Q-TXT1;RespostaText;Molt recomanable.

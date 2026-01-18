@@ -1,0 +1,4 @@
+JP-B08-RANG;Enquesta Rang Vàlid;Test de validació de rangs;Q-TEMP;PreguntaNum;Temperatura preferida (°C);false;-10.0;100.0;;1.0;
+JP-B08-RANG;Enquesta Rang Vàlid;Test de validació de rangs;Q-PH;PreguntaNum;pH de la mostra;true;0.0;14.0;;1.0;
+JP-B08-RANG;Enquesta Rang Vàlid;Test de validació de rangs;Q-PERCENT;PreguntaNum;Percentatge d'humitat;false;0.0;100.0;;0.8;
+JP-B08-RANG;Enquesta Rang Vàlid;Test de validació de rangs;Q-DEC;PreguntaNum;Variació (decimal);false;-1.5;3.5;;0.7;

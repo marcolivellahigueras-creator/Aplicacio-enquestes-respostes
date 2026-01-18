@@ -1,0 +1,6 @@
+ENQ-NORMAL001;normal-test;normal-test;Q-GENDER;PreguntaSeleccioUnica;gender;true;Male|Female;false;1.0;
+ENQ-NORMAL001;normal-test;normal-test;Q-AGECAT;PreguntaSeleccioUnica;age group;true;18-25|26-35|36-50|51+;true;1.0;
+ENQ-NORMAL001;normal-test;normal-test;Q-MARITAL;PreguntaSeleccioUnica;marital status;true;Single|Married|Divorced;false;1.0;
+ENQ-NORMAL001;normal-test;normal-test;Q-INCOME;PreguntaNum;monthly income;true;500.0;6000.0;1.0;
+ENQ-NORMAL001;normal-test;normal-test;Q-CHILDREN;PreguntaSeleccioUnica;children;true;0|1|2|3+;true;1.0;
+ENQ-NORMAL001;normal-test;normal-test;Q-EDUC;PreguntaSeleccioUnica;education;true;Primary|Secondary|University|Postgraduate;true;1.0;
